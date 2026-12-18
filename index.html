@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="format-detection" content="email=no,telephone=no,address=no" />
     <title>About | Valerio Ferraro</title>
     <meta
       name="description"
@@ -27,7 +28,7 @@
       </nav>
     </header>
     <main id="main">
-      <section class="introduction">
+      <section class="introduction" aria-labelledby="home-title">
         <div class="portrait-space">
           <div class="portrait portrait-live" data-portrait data-portrait-manifest="./images/portrait-live/manifest.json">
             <img
@@ -40,18 +41,26 @@
           </div>
         </div>
         <div class="intro-copy">
-          <h1>Valerio Ferraro</h1>
+          <h1 id="home-title">Valerio Ferraro</h1>
           <p>
-            I study how people form beliefs, share narratives, and act on them,
-            with a focus on financial decisions and political behaviour.
+            I like to connect insights from economics, psychology, and anthropology
+            by modeling theory and empirically testing predictions, especially
+            through text analysis.
           </p>
           <p>
-            My interests connect behavioural economics and information with
-            ideas from psychology and anthropology.
+            Through this framework, I explore narratives, financial crises,
+            and various forms of pathological behavior.
+          </p>
+          <p>
+            I am from Naples, Italy. Apart from research, I enjoy literature,
+            movies, cooking, and photography.
+          </p>
+          <p class="email-contact">
+            <span>Email me:</span>
+            <span class="email-address">valerio.ferraro@unibocconi.it</span>
           </p>
           <p class="contact-links">
-            <a href="mailto:valerio.ferraro@unibocconi.it">Email me</a
-            ><a
+            <a
               href="./files/CV-FV-2026.pdf"
               target="_blank"
               rel="noopener"
@@ -61,19 +70,9 @@
           </p>
         </div>
       </section>
-      <section class="home-section">
-        <h2>About</h2>
-        <div>
-          <p>
-            I am from Naples, Italy. Apart from research, I enjoy literature,
-            movies, cooking, and photography.
-          </p>
-        </div>
-      </section>
     </main>
     <footer class="site-footer">
-      <a href="mailto:valerio.ferraro@unibocconi.it">Email</a
-      ><a href="https://www.linkedin.com/in/valerioferraro-p1">LinkedIn</a
+      <span class="email-address">valerio.ferraro@unibocconi.it</span><a href="https://www.linkedin.com/in/valerioferraro-p1">LinkedIn</a
       ><a href="https://github.com/valerio-ferraro">GitHub</a>
     </footer>
   </body>

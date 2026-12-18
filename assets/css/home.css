@@ -12,3 +12,14 @@
   letter-spacing: -.025em;
   line-height: 1.15;
 }
+
+.email-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3em .6em;
+  font-size: .95rem;
+}
+
+@media (min-width: 581px) {
+  .home-page .introduction { align-items: start; }
+}

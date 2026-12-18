@@ -5,6 +5,33 @@
   font-weight: 400;
   font-display: block;
 }
+
+.policy-disclosure > summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  list-style: none;
+  text-decoration: none;
+}
+.policy-disclosure > summary::-webkit-details-marker { display: none; }
+.policy-disclosure > summary::after {
+  content: "";
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid #111;
+  transition: transform 160ms ease;
+}
+.policy-disclosure[open] > summary { margin-bottom: 24px; }
+.policy-disclosure[open] > summary::after { transform: rotate(180deg); }
+.policy-articles > p { margin-bottom: 15px; color: #626262; }
+.policy-disclosure[open] .policy-articles { animation: reveal-articles 180ms ease-out; }
+@keyframes reveal-articles {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
 @font-face {
   font-family: "Computer Modern";
   src: url("../fonts/computer-modern-roman.woff2") format("woff2");

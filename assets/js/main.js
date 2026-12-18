@@ -2,6 +2,18 @@ import {prepareNavigation} from "./navigation.js";
 
 prepareNavigation();
 
+const policyDisclosure = document.querySelector(".policy-disclosure");
+if (policyDisclosure) {
+  const revealPolicy = () => {
+    if (location.hash === "#policy") policyDisclosure.open = true;
+  };
+  revealPolicy();
+  window.addEventListener("hashchange", revealPolicy);
+  document.querySelectorAll('a[href="#policy"]').forEach((link) => {
+    link.addEventListener("click", () => { policyDisclosure.open = true; });
+  });
+}
+
 const gallery = document.querySelector(".gallery");
 if (gallery) {
   document.querySelector("[data-gallery-controls]")?.removeAttribute("hidden");

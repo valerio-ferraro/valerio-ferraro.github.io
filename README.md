@@ -30,8 +30,8 @@ Both servers listen only on the local computer. If port 4173 is occupied, stop t
 
 ## Content
 
-- `index.html`: biography, supplied portrait, research interests, CV and contact links.
-- `research.html`: working paper and sixteen OCPI articles, with their existing authors, dates and links. Academic and policy work are separate.
+- `index.html`: one unified biography beside the supplied portrait, a copyable email address, and CV/contact links.
+- `research.html`: working paper and sixteen OCPI articles, with their existing authors, dates and links. Academic work is visible; non-academic articles are collapsed by default behind a keyboard-accessible disclosure with a small black triangle. Section links and direct #policy visits reveal it.
 - `photography.html`: a white photography environment with an intentionally blank portfolio area awaiting the approved photographic selection. Placeholder images, captions, layout controls and viewer are absent.
 - `public/files/CV-FV-2026.pdf`: the supplied CV, served directly for viewing or saving from the home-page link.
 - `blog.html`: an onward link to public writing, preserving the old address without fictional blog posts.
@@ -47,7 +47,7 @@ The biography is based on the supplied statement of purpose. It does not assert 
 
 ## Design and accessibility
 
-Home uses a near-white background, charcoal text and the supplied colour portrait. The name uses self-hosted DM Sans Medium with natural letter spacing, and the portrait environment is 10% smaller than the original layout on desktop and phone. Research retains its ordered layout and system sans-serif body text. Its main heading uses self-hosted TeX Gyre Pagella Italic, the approved free Palatino-style alternative to Palatino eText Italic; academic and policy article titles use upright Computer Modern (CMU Serif Roman), the traditional LaTeX look, at reduced sizes. The fonts are self-hosted with their licenses. The exact ochre accent is RGB(255, 191, 24), `#ffbf18`. On white, dark link text with ochre underlines keeps the accent readable.
+Home uses a near-white background, charcoal text and the supplied colour portrait. The name uses self-hosted DM Sans Medium with natural letter spacing, and the portrait environment is 10% smaller than the original layout on desktop and phone. Research retains its ordered layout and system sans-serif body text. Its main heading uses self-hosted TeX Gyre Pagella Italic, the approved free Palatino-style alternative to Palatino eText Italic; academic and policy article titles use upright Computer Modern (CMU Serif Roman), the traditional LaTeX look, at reduced sizes with fine ochre underlines that skip letter descenders. Email addresses are selectable text throughout the site, rather than mailto links. The fonts are self-hosted with their licenses. The exact ochre accent is RGB(255, 191, 24), `#ffbf18`. On white, dark link text with ochre underlines keeps the accent readable.
 
 Photography uses pure white, dark text, DM Sans navigation and Libre Caslon Display for its heading. The portfolio area is intentionally empty; no placeholder imagery or gallery controls are displayed or loaded. The gallery styles and JavaScript remain available for the eventual photographic selection. All fonts are served locally with their licenses.
 
