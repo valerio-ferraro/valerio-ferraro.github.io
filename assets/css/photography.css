@@ -34,7 +34,8 @@ html:has(.photography-page) { background: #fff; }
 .photography-page .site-header nav a { font-size: 13px; }
 .photography-page .site-header nav a[aria-current] { text-decoration-thickness: 1px; }
 .photography-page main { padding-top: 66px; }
-.portfolio-heading { display: grid; grid-template-columns: 1fr 240px; gap: 40px; align-items: end; padding-bottom: 44px; }
+.portfolio-heading { padding-bottom: 44px; }
+.portfolio-empty { min-height: clamp(240px, 42vh, 500px); }
 .portfolio-heading h1 {
   margin: 0;
   font-family: "Portfolio Display", Georgia, serif;
@@ -124,7 +125,6 @@ html:has(.photography-page) { background: #fff; }
   .photography-page main,
   .photography-page .site-header,
   .photography-page .site-footer { width: calc(100% - 48px); }
-  .portfolio-heading { grid-template-columns: 1fr 200px; gap: 24px; }
   .portfolio-heading h1 { font-size: clamp(64px, 10.5vw, 100px); }
   .portfolio-intro { font-size: 11px; }
   .photography-page .gallery.sequence { gap: 56px 24px; }
