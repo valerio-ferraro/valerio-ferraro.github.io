@@ -8,7 +8,7 @@ Work continues on `design/editorial-preview`. Pushing this branch runs build che
 
 The repository and this branch are public: source files and images are readable on GitHub. The running preview is bound to `127.0.0.1`, so the preview website is available only on the local computer.
 
-The public website is at https://valerio-ferraro.github.io/. Updating `main` publishes the corresponding build automatically; publish only reviewed changes. Robots directives currently request no indexing; they are not access control.
+The public website is at https://valerio-ferraro.github.io/. Published internal page links include the build revision to prevent old cached pages from resurfacing during navigation. Updating `main` publishes the corresponding build automatically; publish only reviewed changes. Robots directives currently request no indexing; they are not access control.
 
 ## Run
 
@@ -31,7 +31,7 @@ Both servers listen only on the local computer. If port 4173 is occupied, stop t
 ## Content
 
 - `index.html`: one unified biography beside the supplied portrait, a copyable email address, and CV/contact links.
-- `research.html`: working paper and sixteen OCPI articles, with their existing authors, dates and links. Academic work is visible; non-academic articles are collapsed by default behind a keyboard-accessible disclosure with a small black triangle. Section links and direct #policy visits reveal it.
+- `research.html`: working paper and sixteen OCPI articles, with their existing authors, dates and links. Academic work is visible; non-academic articles are collapsed by default behind a keyboard-accessible disclosure with a small black triangle. Direct #policy visits reveal it; the redundant Academic/Non-academic shortcut row is absent.
 - `photography.html`: a white photography environment with an intentionally blank portfolio area awaiting the approved photographic selection. Placeholder images, captions, layout controls and viewer are absent.
 - `public/files/CV-FV-2026.pdf`: the supplied CV, served directly for viewing or saving from the home-page link.
 - `blog.html`: an onward link to public writing, preserving the old address without fictional blog posts.

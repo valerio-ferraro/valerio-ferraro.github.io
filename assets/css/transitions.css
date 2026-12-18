@@ -5,9 +5,9 @@
   }
 
   .site-header .wordmark { view-transition-name: site-wordmark; }
-  .site-header nav a[href$="index.html"] { view-transition-name: nav-about; }
-  .site-header nav a[href$="research.html"] { view-transition-name: nav-research; }
-  .site-header nav a[href$="photography.html"] { view-transition-name: nav-photography; }
+  .site-header nav a[href*="index.html"] { view-transition-name: nav-about; }
+  .site-header nav a[href*="research.html"] { view-transition-name: nav-research; }
+  .site-header nav a[href*="photography.html"] { view-transition-name: nav-photography; }
   main h1 { view-transition-name: page-heading; }
 
   /* Each label travels independently as the spacing and type change. */

@@ -11,10 +11,22 @@ export default defineConfig({
     // Vite recreates entry script tags, so restore the critical attribute.
     transformIndexHtml: {
       order: "post",
-      handler: (html) => html.replace(
-        /<script type="module" crossorigin /g,
-        '<script type="module" crossorigin blocking="render" ',
-      ),
+      handler: (html) => {
+        html = html.replace(
+          /<script type="module" crossorigin /g,
+          '<script type="module" crossorigin blocking="render" ',
+        );
+        // Keep internal navigation on this published version, even when a
+        // visitor's browser still has an older HTML page in its cache.
+        const revision = process.env.GITHUB_SHA?.slice(0, 7);
+        if (revision) {
+          html = html.replace(
+            /href="(\.\/(?:index|research|photography|blog|404)\.html)(#[^"]*)?"/g,
+            (_, path, hash = "") => `href="${path}?v=${revision}${hash}"`,
+          );
+        }
+        return html;
+      },
     },
   }],
   build: {
